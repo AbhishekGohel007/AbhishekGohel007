@@ -217,12 +217,14 @@ Dockerized Laravel with Nginx, Redis, queues and CI/CD.
 
 <img src="https://streak-stats.demolab.com?user=AbhishekGohel007&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&border=30363D&border_radius=8" width="98%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbhishekGohel007&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=A78BFA&area=true&area_color=8B5CF6&title_color=FFFFFF&hide_border=false&border_color=30363D&radius=8" width="98%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbhishekGohel007&theme=github_dark" width="98%"/>
 
+<!-- 🐍 SNAKE: snake.yml workflow ek vaar run thaya pachi niche ni comment kadhi nakho
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbhishekGohel007/AbhishekGohel007/output/github-snake-dark.svg"/>
   <img src="https://raw.githubusercontent.com/AbhishekGohel007/AbhishekGohel007/output/github-snake.svg" width="98%"/>
 </picture>
+-->
 
 </div>
 
