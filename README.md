@@ -17,6 +17,7 @@
 
 I'm **Abhishek**, a Computer Engineering (AI) graduate from Gujarat, India. I build **business software end to end**: Laravel backends, React interfaces, AI agents that automate real workflows, and the Docker pipelines that ship them.
 
+- 🏢 Working as a Full Stack Developer at **Beliance Web**
 - 🔭 Currently building **SolarOps**, a complete ERP for solar businesses
 - 🌱 Learning **Kubernetes** and cloud security
 - 💼 Open to **freelance work, full-time roles and collaborations**
