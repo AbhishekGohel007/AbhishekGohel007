@@ -45,42 +45,89 @@ abhishek@dev:~$ cat profile.json
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
 
-### ⚡ Full Stack (Laravel)
-<img src="https://skillicons.dev/icons?i=laravel,php,react,nextjs,ts,tailwind&perline=3&theme=dark"/>
+### ⚡ Full Stack Developer
+<sub><i>Laravel ecosystem expert</i></sub>
 
-- RESTful & GraphQL APIs
-- Multi-tenant ERP architecture
-- Inertia.js · Livewire · Filament
-- Queues, Jobs, Events, Horizon
-- Role-based access & audit logs
-- Payment & GST invoicing
+<br/>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="38" height="38" alt="Laravel" title="Laravel"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="38" height="38" alt="PHP" title="PHP"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/livewire/livewire-original.svg" width="38" height="38" alt="Livewire" title="Livewire"/>
+<br/><br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="38" height="38" alt="React" title="React"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="38" height="38" alt="Next.js" title="Next.js"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="38" height="38" alt="Tailwind CSS" title="Tailwind CSS"/>
+
+<br/>
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
 
-### 🤖 AI Engineering
-<img src="https://skillicons.dev/icons?i=python,fastapi,tensorflow,pytorch,sklearn,anaconda&perline=3&theme=dark"/>
+### 🤖 AI Engineer
+<sub><i>LLMs, agents & automation</i></sub>
+
+<br/>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="38" height="38" alt="FastAPI" title="FastAPI"/>&nbsp;
+<img src="https://cdn.simpleicons.org/anthropic/D97757" width="38" height="38" alt="Claude" title="Claude"/>
+<br/><br/>
+<img src="https://cdn.simpleicons.org/langchain/1C9C8C" width="38" height="38" alt="LangChain" title="LangChain"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="38" height="38" alt="PyTorch" title="PyTorch"/>&nbsp;
+<img src="https://cdn.simpleicons.org/n8n" width="38" height="38" alt="n8n" title="n8n"/>
+
+<br/>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🛡️ DevOps Engineer
+<sub><i>Ship fast, run secure</i></sub>
+
+<br/>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="38" height="38" alt="Docker" title="Docker"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="38" height="38" alt="GitHub Actions" title="GitHub Actions"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="38" height="38" alt="Linux" title="Linux"/>
+<br/><br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="38" height="38" alt="Nginx" title="Nginx"/>&nbsp;
+<img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="38" height="38" alt="Kubernetes" title="Kubernetes"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="38" height="38" alt="Cloudflare" title="Cloudflare"/>
+
+<br/>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+- RESTful APIs & Sanctum auth
+- Multi-tenant ERP architecture
+- Inertia.js · Livewire · Filament
+- Queues, Jobs, Events & Horizon
+- Role-based access & audit logs
+- Payments & GST invoicing
+
+</td>
+<td valign="top">
 
 - LLM agents & tool-calling
 - RAG with vector databases
 - Prompt engineering & evals
 - AI code review & bug fixing
-- Workflow automation (n8n)
+- Workflow automation
 - AI features inside Laravel apps
 
 </td>
-<td width="33%" valign="top">
-
-### 🛡️ DevOps & Security
-<img src="https://skillicons.dev/icons?i=docker,linux,nginx,githubactions,aws,cloudflare&perline=3&theme=dark"/>
+<td valign="top">
 
 - Docker & Docker Compose
-- CI/CD with GitHub Actions
+- CI/CD pipelines
 - Zero-downtime deployments
-- Nginx, SSL, server hardening
-- Monitoring & log management
+- Nginx, SSL & server hardening
+- Monitoring & logging
 - OWASP security practices
 
 </td>
@@ -109,61 +156,76 @@ flowchart LR
 <div align="center">
 
 <table>
-<tr><td colspan="6" align="center"><b>⚡ Backend</b></td></tr>
+<tr><th width="150">Category</th><th>Technologies</th></tr>
 <tr>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="44" height="44" alt="Laravel"/><br/><sub><b>Laravel</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="44" height="44" alt="PHP"/><br/><sub><b>PHP</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/livewire/livewire-original.svg" width="44" height="44" alt="Livewire"/><br/><sub><b>Livewire</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="44" height="44" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt="Python"/><br/><sub><b>Python</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="44" height="44" alt="FastAPI"/><br/><sub><b>FastAPI</b></sub></td>
+<td align="center"><b>⚡<br/>Backend</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="42" height="42" alt="Laravel" title="Laravel"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="42" height="42" alt="PHP" title="PHP"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/livewire/livewire-original.svg" width="42" height="42" alt="Livewire" title="Livewire"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js" title="Node.js"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="42" height="42" alt="FastAPI" title="FastAPI"/>
+</td>
 </tr>
-<tr><td colspan="6" align="center"><b>🎨 Frontend</b></td></tr>
 <tr>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="44" height="44" alt="React"/><br/><sub><b>React</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/nextdotjs/white" width="44" height="44" alt="Next.js"/><br/><sub><b>Next.js</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="44" height="44" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="44" height="44" alt="Tailwind"/><br/><sub><b>Tailwind</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/alpinejs/alpinejs-original.svg" width="44" height="44" alt="Alpine.js"/><br/><sub><b>Alpine.js</b></sub></td>
+<td align="center"><b>🎨<br/>Frontend</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt="React" title="React"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="42" height="42" alt="Next.js" title="Next.js"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" title="TypeScript"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/alpinejs/alpinejs-original.svg" width="42" height="42" alt="Alpine.js" title="Alpine.js"/>
+</td>
 </tr>
-<tr><td colspan="6" align="center"><b>🤖 AI & Automation</b></td></tr>
 <tr>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/anthropic/D97757" width="44" height="44" alt="Claude"/><br/><sub><b>Claude</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/langchain/white" width="44" height="44" alt="LangChain"/><br/><sub><b>LangChain</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/huggingface" width="44" height="44" alt="Hugging Face"/><br/><sub><b>Hugging Face</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/ollama/white" width="44" height="44" alt="Ollama"/><br/><sub><b>Ollama</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="44" height="44" alt="PyTorch"/><br/><sub><b>PyTorch</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/n8n" width="44" height="44" alt="n8n"/><br/><sub><b>n8n</b></sub></td>
+<td align="center"><b>🤖<br/>AI / ML</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/anthropic/D97757" width="42" height="42" alt="Claude" title="Claude"/>&nbsp;
+<img src="https://cdn.simpleicons.org/langchain/1C9C8C" width="42" height="42" alt="LangChain" title="LangChain"/>&nbsp;
+<img src="https://cdn.simpleicons.org/huggingface" width="42" height="42" alt="Hugging Face" title="Hugging Face"/>&nbsp;
+<img src="https://cdn.simpleicons.org/ollama/A1A1AA" width="42" height="42" alt="Ollama" title="Ollama"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="42" height="42" alt="PyTorch" title="PyTorch"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="42" height="42" alt="TensorFlow" title="TensorFlow"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="42" height="42" alt="Jupyter" title="Jupyter"/>&nbsp;
+<img src="https://cdn.simpleicons.org/n8n" width="42" height="42" alt="n8n" title="n8n"/>
+</td>
 </tr>
-<tr><td colspan="6" align="center"><b>🗄️ Databases</b></td></tr>
 <tr>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="44" height="44" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="44" height="44" alt="Redis"/><br/><sub><b>Redis</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="44" height="44" alt="Jupyter"/><br/><sub><b>Jupyter</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="44" height="44" alt="TensorFlow"/><br/><sub><b>TensorFlow</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="44" height="44" alt="Postman"/><br/><sub><b>Postman</b></sub></td>
+<td align="center"><b>🗄️<br/>Database</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="42" height="42" alt="MySQL" title="MySQL"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="42" height="42" alt="Redis" title="Redis"/>
+</td>
 </tr>
-<tr><td colspan="6" align="center"><b>☁️ DevOps & Cloud</b></td></tr>
 <tr>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="44" height="44" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="44" height="44" alt="Actions"/><br/><sub><b>Actions</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="44" height="44" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="44" height="44" alt="Nginx"/><br/><sub><b>Nginx</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/amazonwebservices/FF9900" width="44" height="44" alt="AWS"/><br/><sub><b>AWS</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="44" height="44" alt="Cloudflare"/><br/><sub><b>Cloudflare</b></sub></td>
+<td align="center"><b>☁️<br/>DevOps</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" title="Docker"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="42" height="42" alt="GitHub Actions" title="GitHub Actions"/>&nbsp;
+<img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="42" height="42" alt="Kubernetes" title="Kubernetes"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="42" height="42" alt="Linux" title="Linux"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="42" height="42" alt="Nginx" title="Nginx"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="42" height="42" alt="Cloudflare" title="Cloudflare"/>
+</td>
 </tr>
-<tr><td colspan="6" align="center"><b>🧰 Tools</b></td></tr>
 <tr>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" height="44" alt="Git"/><br/><sub><b>Git</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/github/white" width="44" height="44" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" height="44" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="44" height="44" alt="Figma"/><br/><sub><b>Figma</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" width="44" height="44" alt="Composer"/><br/><sub><b>Composer</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="44" height="44" alt="Vite"/><br/><sub><b>Vite</b></sub></td>
+<td align="center"><b>🧰<br/>Tools</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git"/>&nbsp;
+<img src="https://cdn.simpleicons.org/github/8B5CF6" width="42" height="42" alt="GitHub" title="GitHub"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" title="VS Code"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="42" height="42" alt="Postman" title="Postman"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="42" height="42" alt="Figma" title="Figma"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" width="42" height="42" alt="Composer" title="Composer"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite" title="Vite"/>
+</td>
 </tr>
 </table>
+
+<sub>💡 Hover over any logo to see its name</sub>
 
 </div>
 
