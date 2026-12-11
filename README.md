@@ -103,67 +103,69 @@ flowchart LR
     H -.feedback.-> B
 ```
 
-<!-- ════════════════════════════ TOOLKIT ════════════════════════════ -->
-## 🛠️ Complete Toolkit
+<!-- ════════════════════════════ TECH STACK ════════════════════════════ -->
+## 🛠️ Tech Stack
 
-<details open>
-<summary><b>🔧 Backend & Frameworks</b></summary>
-<br/>
+<div align="center">
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire-FB70A9?style=for-the-badge&logo=livewire&logoColor=white)
-![Filament](https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logo=laravel&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-</details>
+<table>
+<tr><td colspan="6" align="center"><b>⚡ Backend</b></td></tr>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="44" height="44" alt="Laravel"/><br/><sub><b>Laravel</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="44" height="44" alt="PHP"/><br/><sub><b>PHP</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/livewire/livewire-original.svg" width="44" height="44" alt="Livewire"/><br/><sub><b>Livewire</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="44" height="44" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt="Python"/><br/><sub><b>Python</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="44" height="44" alt="FastAPI"/><br/><sub><b>FastAPI</b></sub></td>
+</tr>
+<tr><td colspan="6" align="center"><b>🎨 Frontend</b></td></tr>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="44" height="44" alt="React"/><br/><sub><b>React</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/nextdotjs/white" width="44" height="44" alt="Next.js"/><br/><sub><b>Next.js</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="44" height="44" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="44" height="44" alt="Tailwind"/><br/><sub><b>Tailwind</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/alpinejs/alpinejs-original.svg" width="44" height="44" alt="Alpine.js"/><br/><sub><b>Alpine.js</b></sub></td>
+</tr>
+<tr><td colspan="6" align="center"><b>🤖 AI & Automation</b></td></tr>
+<tr>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/anthropic/D97757" width="44" height="44" alt="Claude"/><br/><sub><b>Claude</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/langchain/white" width="44" height="44" alt="LangChain"/><br/><sub><b>LangChain</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/huggingface" width="44" height="44" alt="Hugging Face"/><br/><sub><b>Hugging Face</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/ollama/white" width="44" height="44" alt="Ollama"/><br/><sub><b>Ollama</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="44" height="44" alt="PyTorch"/><br/><sub><b>PyTorch</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/n8n" width="44" height="44" alt="n8n"/><br/><sub><b>n8n</b></sub></td>
+</tr>
+<tr><td colspan="6" align="center"><b>🗄️ Databases</b></td></tr>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="44" height="44" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="44" height="44" alt="Redis"/><br/><sub><b>Redis</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="44" height="44" alt="Jupyter"/><br/><sub><b>Jupyter</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="44" height="44" alt="TensorFlow"/><br/><sub><b>TensorFlow</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="44" height="44" alt="Postman"/><br/><sub><b>Postman</b></sub></td>
+</tr>
+<tr><td colspan="6" align="center"><b>☁️ DevOps & Cloud</b></td></tr>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="44" height="44" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="44" height="44" alt="Actions"/><br/><sub><b>Actions</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="44" height="44" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="44" height="44" alt="Nginx"/><br/><sub><b>Nginx</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/amazonwebservices/FF9900" width="44" height="44" alt="AWS"/><br/><sub><b>AWS</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="44" height="44" alt="Cloudflare"/><br/><sub><b>Cloudflare</b></sub></td>
+</tr>
+<tr><td colspan="6" align="center"><b>🧰 Tools</b></td></tr>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" height="44" alt="Git"/><br/><sub><b>Git</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/github/white" width="44" height="44" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" height="44" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="44" height="44" alt="Figma"/><br/><sub><b>Figma</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" width="44" height="44" alt="Composer"/><br/><sub><b>Composer</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="44" height="44" alt="Vite"/><br/><sub><b>Vite</b></sub></td>
+</tr>
+</table>
 
-<details open>
-<summary><b>🎨 Frontend</b></summary>
-<br/>
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Inertia](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=black)
-</details>
-
-<details open>
-<summary><b>🤖 AI & Automation</b></summary>
-<br/>
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-</details>
-
-<details open>
-<summary><b>🗄️ Databases</b></summary>
-<br/>
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Vector%20DB-000000?style=for-the-badge&logo=pinecone&logoColor=white)
-</details>
-
-<details open>
-<summary><b>☁️ DevOps, Cloud & Security</b></summary>
-<br/>
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Kali](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-</details>
+</div>
 
 <!-- ════════════════════════════ PROJECTS ════════════════════════════ -->
 ## 🚀 Featured Projects
