@@ -18,10 +18,13 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,25:4C1D95,50:C4B5FD,75:4C1D95,100:09090B&height=3&section=header" width="100%"/>
 
 <!-- ════════════════════════════ WHOAMI ════════════════════════════ -->
-## `$ whoami`
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:2E1065,45:6D28D9,100:A78BFA&height=64&section=header&fontSize=26&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn&stroke=C4B5FD&strokeWidth=1&text=%24%20whoami" width="100%" alt="$ whoami"/>
+</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,25:4C1D95,50:C4B5FD,75:4C1D95,100:09090B&height=3&section=header" width="60%"/>
 
 ```bash
 abhishek@dev:~$ cat profile.json
@@ -41,7 +44,10 @@ abhishek@dev:~$ cat profile.json
 > I design and ship **production-grade business software** end to end: from database schema and Laravel APIs, to React interfaces, to AI agents that automate real work, to Dockerized deployments running on CI/CD.
 
 <!-- ════════════════════════════ 3 PILLARS ════════════════════════════ -->
-## 🧩 What I Do
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:2E1065,45:6D28D9,100:A78BFA&height=64&section=header&fontSize=26&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn&stroke=C4B5FD&strokeWidth=1&text=WHAT%20I%20DO" width="100%" alt="WHAT I DO"/>
+</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,25:4C1D95,50:C4B5FD,75:4C1D95,100:09090B&height=3&section=header" width="60%"/>
 
 <table>
 <tr>
@@ -135,7 +141,10 @@ abhishek@dev:~$ cat profile.json
 </table>
 
 <!-- ════════════════════════════ PIPELINE ════════════════════════════ -->
-## ⚙️ How I Ship Software
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:2E1065,45:6D28D9,100:A78BFA&height=64&section=header&fontSize=26&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn&stroke=C4B5FD&strokeWidth=1&text=HOW%20I%20SHIP%20SOFTWARE" width="100%" alt="HOW I SHIP SOFTWARE"/>
+</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,25:4C1D95,50:C4B5FD,75:4C1D95,100:09090B&height=3&section=header" width="60%"/>
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#2E1065','primaryTextColor':'#FFFFFF','primaryBorderColor':'#A78BFA','lineColor':'#8B5CF6','secondaryColor':'#18181B','tertiaryColor':'#09090B','fontFamily':'JetBrains Mono'}}}%%
@@ -151,7 +160,10 @@ flowchart LR
 ```
 
 <!-- ════════════════════════════ TECH STACK ════════════════════════════ -->
-## 🛠️ Tech Stack
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:2E1065,45:6D28D9,100:A78BFA&height=64&section=header&fontSize=26&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn&stroke=C4B5FD&strokeWidth=1&text=TECH%20STACK" width="100%" alt="TECH STACK"/>
+</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,25:4C1D95,50:C4B5FD,75:4C1D95,100:09090B&height=3&section=header" width="60%"/>
 
 <div align="center">
 
@@ -230,7 +242,10 @@ flowchart LR
 </div>
 
 <!-- ════════════════════════════ PROJECTS ════════════════════════════ -->
-## 🚀 Featured Projects
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:2E1065,45:6D28D9,100:A78BFA&height=64&section=header&fontSize=26&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn&stroke=C4B5FD&strokeWidth=1&text=FEATURED%20PROJECTS" width="100%" alt="FEATURED PROJECTS"/>
+</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,25:4C1D95,50:C4B5FD,75:4C1D95,100:09090B&height=3&section=header" width="60%"/>
 
 <table>
 <tr>
@@ -296,7 +311,10 @@ Dockerized Laravel stack with Nginx, Redis, queue workers and a GitHub Actions p
 </table>
 
 <!-- ════════════════════════════ STATS ════════════════════════════ -->
-## 📊 GitHub Analytics
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:2E1065,45:6D28D9,100:A78BFA&height=64&section=header&fontSize=26&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn&stroke=C4B5FD&strokeWidth=1&text=GITHUB%20ANALYTICS" width="100%" alt="GITHUB ANALYTICS"/>
+</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,25:4C1D95,50:C4B5FD,75:4C1D95,100:09090B&height=3&section=header" width="60%"/>
 
 <div align="center">
 
