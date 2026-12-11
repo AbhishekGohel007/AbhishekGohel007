@@ -7,9 +7,6 @@
 <br/>
 
 <a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=A78BFA"/></a>
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=A78BFA"/></a>
-<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=googlechrome&logoColor=A78BFA"/></a>
-<a href="https://wa.me/91XXXXXXXXXX"><img src="https://img.shields.io/badge/WhatsApp-0D1117?style=flat-square&logo=whatsapp&logoColor=A78BFA"/></a>
 <img src="https://komarev.com/ghpvc/?username=AbhishekGohel007&label=Views&style=flat-square&color=6D28D9&labelColor=0D1117"/>
 
 </div>
@@ -234,7 +231,7 @@ Dockerized Laravel with Nginx, Redis, queues and CI/CD.
 
 **Let's build something great together** 💜
 
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Get%20in%20touch-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:4C1D95,100:0D1117&height=110&section=footer" width="100%"/>
 
